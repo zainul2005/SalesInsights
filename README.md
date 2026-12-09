@@ -77,7 +77,7 @@ Explore the interactive dashboard:
 
 ## 🖥️ Dashboard Preview
 
-![SalesInsights Dashboard](dashboard.png)
+![SalesInsights Dashboard](Dashboard.png)
 
 ## 💡 Project Outcome
 
